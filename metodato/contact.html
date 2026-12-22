@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | metoDATO by Datorian</title>
-  <meta name="description" content="Contact Datorian about metoDATO. Tell us which application costs the most to store and we will reply with an assessment.">
+  <meta name="description" content="Tell Datorian which application costs the most to store. We reply to your email with an assessment of the savings and the steps to get there.">
   <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#282d36">
   <link rel="icon" href="favicon.png" type="image/png">
@@ -12,8 +12,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contact.css">
 </head>
-<body>
+<body class="contact-page">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-head">
@@ -23,65 +24,160 @@
         <span class="brand-by">by Datorian</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="index.html">Back to metoDATO</a>
+        <a href="index.html#program">Program</a>
+        <a href="index.html#results">Results</a>
+        <a href="index.html#faq">FAQ</a>
         <a href="../">Datorian home</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="section contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <p class="eyebrow">Start here</p>
-        <h1 id="contact-title" class="display-2">Tell us about <em>your application.</em></h1>
-        <p class="intro">Tell us which application costs the most to store. We will reply to your email address with an assessment of the savings and the steps to get there.</p>
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
 
-        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-          <input type="hidden" name="subject" value="New metoDATO conversation request">
-          <input type="hidden" name="from_name" value="metoDATO website">
-          <input type="hidden" name="redirect" value="https://datorian.com/metodato/contact.html?sent=1">
+        <div class="contact-intro rise">
+          <p class="eyebrow">Start here</p>
+          <h1 id="contact-title">Tell us which application <em>costs the most to store.</em></h1>
+          <p class="lede">We will reply to your email with an assessment of the savings and the steps to get there. We start with one application, so you see results before you commit to more.</p>
 
-          <div class="field">
-            <label for="name">Your name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="company">Company</label>
-            <input id="company" name="company" type="text" autocomplete="organization">
-          </div>
-          <div class="field">
-            <label for="phone">Phone (optional)</label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel">
-          </div>
-          <div class="field full">
-            <label for="application">Which application costs the most to store?</label>
-            <input id="application" name="application" type="text">
-          </div>
-          <div class="field full">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" required></textarea>
-          </div>
+          <ul class="promise">
+            <li><span class="ico" aria-hidden="true">1</span><div><strong>One application at a time</strong><span>Start with the system that costs the most, then expand.</span></div></li>
+            <li><span class="ico" aria-hidden="true">2</span><div><strong>Savings measured against your baseline</strong><span>Every number is tied to your own cost, not a generic estimate.</span></div></li>
+            <li><span class="ico" aria-hidden="true">3</span><div><strong>Knowledge stays with your team</strong><span>We hand over the process, so your people can run it after we leave.</span></div></li>
+          </ul>
 
-          <div class="hp" aria-hidden="true">
-            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+          <h2 class="steps-title">What happens next</h2>
+          <ol class="steps">
+            <li><strong>We review your note.</strong> We look at the application and what it costs to keep.</li>
+            <li><strong>We send an assessment.</strong> You get the savings estimate and a clear plan by email.</li>
+            <li><strong>We agree the next step.</strong> Together we decide whether and how to start.</li>
+          </ol>
+        </div>
+
+        <div class="contact-card rise">
+          <h2 class="card-title">Send us a request</h2>
+          <p class="card-sub">Takes about two minutes. Fields marked with an asterisk are required.</p>
+
+          <div id="form-alert" class="form-alert" role="alert"></div>
+
+          <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+            <input type="hidden" name="subject" value="New metoDATO conversation request">
+            <input type="hidden" name="from_name" value="metoDATO website">
+            <input type="hidden" id="interests" name="interests" value="Not specified">
+
+            <fieldset class="fieldset">
+              <legend>About you</legend>
+              <div class="grid2">
+                <div class="field">
+                  <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+                  <input id="name" name="name" type="text" autocomplete="name" required>
+                  <span class="err-msg" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                  <span class="err-msg" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="company">Company</label>
+                  <input id="company" name="company" type="text" autocomplete="organization">
+                  <span class="err-msg" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone <span class="opt">(optional)</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel">
+                  <span class="err-msg" aria-live="polite"></span>
+                </div>
+                <div class="field full">
+                  <label for="role">Your role</label>
+                  <select id="role" name="role">
+                    <option value="">Choose one</option>
+                    <option>Executive or owner</option>
+                    <option>IT or infrastructure</option>
+                    <option>Data or engineering</option>
+                    <option>Finance</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fieldset">
+              <legend>About the application</legend>
+              <div class="field">
+                <label for="application">Application name</label>
+                <input id="application" name="application" type="text" placeholder="For example, claims archive or ERP">
+              </div>
+              <div class="grid2">
+                <div class="field">
+                  <label for="storage">Data stored</label>
+                  <select id="storage" name="storage">
+                    <option value="">Not sure</option>
+                    <option>Under 1 TB</option>
+                    <option>1 to 10 TB</option>
+                    <option>10 to 50 TB</option>
+                    <option>More than 50 TB</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <span class="label" id="interest-label">What are you looking for?</span>
+                  <div class="chips" role="group" aria-labelledby="interest-label">
+                    <label class="chip"><input type="checkbox" name="interest_choice" value="Govern"><span>Govern</span></label>
+                    <label class="chip"><input type="checkbox" name="interest_choice" value="Optimize"><span>Optimize</span></label>
+                    <label class="chip"><input type="checkbox" name="interest_choice" value="Prepare for AI"><span>Prepare for AI</span></label>
+                    <label class="chip"><input type="checkbox" name="interest_choice" value="Not sure yet"><span>Not sure yet</span></label>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="message">Anything else we should know? <span class="opt">(optional)</span></label>
+                <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current storage costs, retention rules, timelines or concerns"></textarea>
+                <span class="counter" id="msg-count" aria-live="polite">0 / 1000</span>
+                <span class="err-msg" aria-live="polite"></span>
+              </div>
+            </fieldset>
+
+            <div class="hp" aria-hidden="true">
+              <label>Leave this field empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+            </div>
+
+            <p class="consent">We use your details only to reply to this request. We do not add you to a mailing list.</p>
+
+            <button type="submit" class="btn-send">
+              <span class="spinner" aria-hidden="true"></span>
+              <span class="btn-label">Send request</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </form>
+
+          <div id="form-status" class="success" role="status" hidden>
+            <div class="tick" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#0a7a3d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path class="tick-path" d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            </div>
+            <h2 tabindex="-1">Thank you<span id="success-name"></span>.</h2>
+            <p>Your request is in. We will reply to the email you gave us with an assessment and the steps to get there.</p>
+            <button type="button" class="btn-ghost" data-again>Send another request</button>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <button type="submit" class="btn primary">Send message</button>
-        </form>
-
-        <p id="form-status" class="form-status" role="status" hidden>Thank you. Your message has been sent, and we will reply to the email address you gave us.</p>
-
-        <address class="contact-address">
-          <p><strong>Datorian</strong></p>
-          <p>224 Brooklyn Avenue<br>Spotswood, New Jersey 08884</p>
-          <p>Phone <a href="tel:+17324700033">(732) 470-0033</a></p>
-          <p>Email <a href="mailto:info@datorian.com">info@datorian.com</a></p>
-        </address>
+    <section class="contact-direct" aria-label="Other ways to reach us">
+      <div class="wrap direct-grid">
+        <a class="direct-card" href="tel:+17324700033">
+          <span class="k">Call</span>
+          <span class="v">(732) 470-0033</span>
+        </a>
+        <a class="direct-card" href="mailto:info@datorian.com">
+          <span class="k">Email</span>
+          <span class="v">info@datorian.com</span>
+        </a>
+        <div class="direct-card static">
+          <span class="k">Visit</span>
+          <span class="v">224 Brooklyn Avenue<br>Spotswood, New Jersey 08884</span>
+        </div>
       </div>
     </section>
   </main>
@@ -89,10 +185,11 @@
   <footer class="site-foot">
     <div class="wrap foot">
       <span>© Datorian. metoDATO is a Datorian product.</span>
-      <span><a href="../#privacy">Privacy policy</a></span>
+      <span><a href="../#privacy">Privacy policy</a> · <a href="index.html">metoDATO overview</a></span>
     </div>
   </footer>
 
   <script src="app.js" defer></script>
+  <script src="contact.js" defer></script>
 </body>
 </html>
