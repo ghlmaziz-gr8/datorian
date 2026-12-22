@@ -13,7 +13,7 @@
 - Transfers (shipped): move data between storage systems on demand, daily or weekly; track, retry or cancel runs.
 - Siphon (guided extract): read-only extract from databases in the chosen format. Live database connection is in progress.
 - AI Ready (shipped): metadata-first AI datasets, with RAG and analytics presets and refresh on schedule.
-- Virtuoso (prototype): byte-range queries over archived data, with saved queries and an insights board.
+- Virtuoso (shipped): byte-range queries over archived data, with saved queries and an insights board.
 
 ## Measured results (from completed projects)
 
