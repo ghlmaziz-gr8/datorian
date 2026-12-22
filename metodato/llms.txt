@@ -1,0 +1,40 @@
+# metoDATO by Datorian
+
+> metoDATO is an enterprise platform from Datorian for metadata management, data governance and IT cost reduction. It is delivered as one program that governs data, optimizes its storage cost, and prepares governed data for AI. Datorian is based in Spotswood, New Jersey.
+
+## What it does
+
+- Govern: metadata for every source and dataset, role-based access control, and an audit log of every transfer and change.
+- Optimize: moves less frequently read data to low-cost cloud object storage and keeps it queryable. Savings are measured per transfer against each client's own cost baseline.
+- Prepare for AI: Siphon extracts the rows AI needs; AI Ready builds datasets that are metadata-first, with values excluded unless approved, plus chunking presets and refresh rules.
+
+## Capabilities
+
+- Transfers (shipped): move data between storage systems on demand, daily or weekly; track, retry or cancel runs.
+- Siphon (guided extract): read-only extract from databases in the chosen format. Live database connection is in progress.
+- AI Ready (shipped): metadata-first AI datasets, with RAG and analytics presets and refresh on schedule.
+- Virtuoso (prototype): byte-range queries over archived data, with saved queries and an insights board.
+
+## Measured results (from completed projects)
+
+- About $3.1M in savings a year across ten completed projects, with applications retired or archived in five months.
+- Claims archive on DB2 mainframe: 27.5 TB optimized; retention on the mainframe cut to 3 months; storage cost about $785k a month against a predicted $1.2M.
+- Oracle application: 19.5 TB optimized and $1.5M in Oracle storage savings over 5 years.
+Savings depend on each client's cost baseline.
+
+## Delivery
+
+- Assess one application, then Govern, Optimize and Prepare for AI.
+- Fixed-price or time-and-material engagements, a single point of contact, and knowledge transfer to client teams.
+
+## Contact
+
+- Email: info@datorian.com
+- Phone: +1 732 470 0033
+- Address: 224 Brooklyn Avenue, Spotswood, New Jersey 08884, USA
+- Website: https://datorian.com/metodato/
+
+## Optional
+
+- Overview video: https://youtu.be/64aTsIswuO8
+- Datorian home: https://datorian.com/
