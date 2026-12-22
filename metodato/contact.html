@@ -107,33 +107,31 @@
             <fieldset class="fieldset">
               <legend>About the application</legend>
               <div class="field">
-                <label for="application">Application name</label>
+                <label for="application">Application name <span class="opt">(optional)</span></label>
                 <input id="application" name="application" type="text" placeholder="For example, claims archive or ERP">
               </div>
-              <div class="grid2">
-                <div class="field">
-                  <label for="storage">Data stored</label>
-                  <select id="storage" name="storage">
-                    <option value="">Not sure</option>
-                    <option>Under 1 TB</option>
-                    <option>1 to 10 TB</option>
-                    <option>10 to 50 TB</option>
-                    <option>More than 50 TB</option>
-                  </select>
-                </div>
-                <div class="field">
-                  <span class="label" id="interest-label">What are you looking for?</span>
-                  <div class="chips" role="group" aria-labelledby="interest-label">
-                    <label class="chip"><input type="checkbox" name="interest_choice" value="Govern"><span>Govern</span></label>
-                    <label class="chip"><input type="checkbox" name="interest_choice" value="Optimize"><span>Optimize</span></label>
-                    <label class="chip"><input type="checkbox" name="interest_choice" value="Prepare for AI"><span>Prepare for AI</span></label>
-                    <label class="chip"><input type="checkbox" name="interest_choice" value="Not sure yet"><span>Not sure yet</span></label>
-                  </div>
+              <div class="field">
+                <label for="storage">How much data does it store?</label>
+                <select id="storage" name="storage">
+                        <option value="">Not sure</option>
+                        <option>Under 1 TB</option>
+                        <option>1 to 10 TB</option>
+                        <option>10 to 50 TB</option>
+                        <option>More than 50 TB</option>
+                </select>
+              </div>
+              <div class="field">
+                <span class="label" id="interest-label">What are you looking for?</span>
+                <div class="chips" role="group" aria-labelledby="interest-label">
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Govern"><span>Govern</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Optimize"><span>Optimize</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Prepare for AI"><span>Prepare for AI</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Not sure yet"><span>Not sure yet</span></label>
                 </div>
               </div>
               <div class="field">
                 <label for="message">Anything else we should know? <span class="opt">(optional)</span></label>
-                <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current storage costs, retention rules, timelines or concerns"></textarea>
+                <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current costs, retention rules, timelines, or concerns"></textarea>
                 <span class="counter" id="msg-count" aria-live="polite">0 / 1000</span>
                 <span class="err-msg" aria-live="polite"></span>
               </div>

@@ -116,43 +116,41 @@
                             </div>
                         </fieldset>
 
-                        <fieldset class="fieldset">
-                            <legend>About your need</legend>
-                            <div class="grid2">
-                                <div class="field">
-                                    <label for="service">What do you need help with?</label>
-                                    <select id="service" name="service">
-                                        <option value="">Not sure</option>
-                                        <option>IT cost reduction</option>
-                                        <option>Data optimization</option>
-                                        <option>Storage management</option>
-                                        <option>Data archiving</option>
-                                        <option>Data migration</option>
-                                        <option>Application decommissioning</option>
-                                        <option>Offshoring cost management</option>
-                                    </select>
-                                </div>
-                                <div class="field">
-                                    <span class="label" id="interest-label">What are you looking for?</span>
-                                    <div class="chips" role="group" aria-labelledby="interest-label">
-                                        <label class="chip"><input type="checkbox" name="interest_choice" value="Lower IT cost"><span>Lower IT cost</span></label>
-                                        <label class="chip"><input type="checkbox" name="interest_choice" value="Data optimization"><span>Data optimization</span></label>
-                                        <label class="chip"><input type="checkbox" name="interest_choice" value="Archiving"><span>Archiving</span></label>
-                                        <label class="chip"><input type="checkbox" name="interest_choice" value="Not sure yet"><span>Not sure yet</span></label>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="field">
-                                <label for="application">System or application <span class="opt">(optional)</span></label>
-                                <input id="application" name="application" type="text" placeholder="For example, claims archive or ERP">
-                            </div>
-                            <div class="field">
-                                <label for="message">Anything else we should know? <span class="opt">(optional)</span></label>
-                                <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current costs, timelines, or concerns"></textarea>
-                                <span class="counter" id="msg-count" aria-live="polite">0 / 1000</span>
-                                <span class="err-msg" aria-live="polite"></span>
-                            </div>
-                        </fieldset>
+            <fieldset class="fieldset">
+              <legend>About your need</legend>
+              <div class="field">
+                <label for="service">What do you need help with?</label>
+                <select id="service" name="service">
+                        <option value="">Not sure</option>
+                        <option>IT cost reduction</option>
+                        <option>Data optimization</option>
+                        <option>Storage management</option>
+                        <option>Data archiving</option>
+                        <option>Data migration</option>
+                        <option>Application decommissioning</option>
+                        <option>Offshoring cost management</option>
+                </select>
+              </div>
+              <div class="field">
+                <span class="label" id="interest-label">What are you looking for?</span>
+                <div class="chips" role="group" aria-labelledby="interest-label">
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Lower IT cost"><span>Lower IT cost</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Data optimization"><span>Data optimization</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Archiving"><span>Archiving</span></label>
+                      <label class="chip"><input type="checkbox" name="interest_choice" value="Not sure yet"><span>Not sure yet</span></label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="application">System or application <span class="opt">(optional)</span></label>
+                <input id="application" name="application" type="text" placeholder="For example, claims archive or ERP">
+              </div>
+              <div class="field">
+                <label for="message">Anything else we should know? <span class="opt">(optional)</span></label>
+                <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current costs, timelines, or concerns"></textarea>
+                <span class="counter" id="msg-count" aria-live="polite">0 / 1000</span>
+                <span class="err-msg" aria-live="polite"></span>
+              </div>
+            </fieldset>
 
                         <div class="hp" aria-hidden="true">
                             <label>Leave this field empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>

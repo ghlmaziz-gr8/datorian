@@ -135,3 +135,23 @@ a.direct-card:focus-visible { outline: 3px solid rgba(0, 136, 204, 0.4); outline
 .contact-page .navbar { margin-bottom: 0; }
 .contact-page .contact-hero { padding-top: 48px; }
 .contact-page .direct-card { color: var(--ink); }
+
+
+/* Layout refinement: one clear column per section, no stretched fields */
+.contact-card { padding: 40px; }
+.card-sub { margin-bottom: 30px; }
+.fieldset { margin: 0 0 32px; padding: 0 0 32px; }
+.fieldset:not(:last-of-type) { border-bottom: 1px solid var(--line, #dfe3ea); }
+.fieldset legend { margin-bottom: 18px; }
+.grid2 { grid-template-columns: 1fr 1fr; gap: 18px 20px; align-items: start; }
+.field { gap: 8px; margin-bottom: 20px; }
+.grid2 .field { margin-bottom: 0; }
+.field input, .field select { height: 52px; }
+.field textarea { min-height: 140px; }
+.chips { gap: 10px; }
+.chip span { padding: 10px 16px; }
+.counter { display: block; text-align: right; margin-top: 6px; }
+.err-msg { min-height: 0; }
+.btn-send { height: 58px; margin-top: 8px; }
+.consent { margin-top: 0; margin-bottom: 22px; }
+@media (max-width: 600px) { .contact-card { padding: 24px; } .grid2 { grid-template-columns: 1fr; } }
