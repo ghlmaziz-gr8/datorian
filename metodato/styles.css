@@ -193,3 +193,26 @@ p { margin: 0 0 12px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* contact page and video dialog */
+.contact-grid.start { align-items: start; }
+.contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 36px; max-width: 760px; }
+.contact-form[hidden] { display: none; }
+.field { display: grid; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 14px; font-weight: 600; color: var(--ink); }
+.field input, .field select, .field textarea { font: inherit; font-size: 16px; width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--ink); }
+.field textarea { resize: vertical; }
+.contact-form .btn { grid-column: 1 / -1; justify-self: start; border: 0; cursor: pointer; font-family: var(--sans); }
+.hp { display: none !important; }
+.form-status { margin-top: 28px; padding: 20px 24px; border-radius: 16px; background: var(--white); border: 1px solid var(--line); }
+.form-status[hidden] { display: none; }
+.video-dialog { width: min(960px, 92vw); padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--paper); color: var(--ink); box-shadow: 0 30px 80px rgba(7, 11, 19, 0.45); }
+.video-dialog::backdrop { background: rgba(7, 11, 19, 0.72); backdrop-filter: blur(4px); }
+.video-head { display: flex; align-items: center; gap: 16px; padding: 16px 22px; border-bottom: 1px solid var(--line); }
+.video-head img { width: 112px; height: auto; }
+.video-head h2 { flex: 1; margin: 0; font-family: var(--serif); font-size: 1.3rem; color: var(--ink); }
+.video-close { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--white); color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 760px) { .contact-form { grid-template-columns: 1fr; } }

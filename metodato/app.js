@@ -71,4 +71,28 @@
       });
     });
   }
+
+  // Watch the overview: opens the video in a dialog framed with the metoDATO logo
+  var dlg = document.getElementById('video-dialog');
+  if (dlg && typeof dlg.showModal === 'function') {
+    var frame = dlg.querySelector('iframe');
+    var videoSrc = 'https://www.youtube-nocookie.com/embed/64aTsIswuO8?rel=0';
+    document.querySelectorAll('[data-video-open]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        frame.src = videoSrc + '&autoplay=1';
+        dlg.showModal();
+      });
+    });
+    dlg.querySelector('.video-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) { dlg.close(); } });
+    dlg.addEventListener('close', function () { frame.src = ''; });
+  }
+
+  // Contact page: after Web3Forms redirects back with ?sent=1, show the thank-you note
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('form-status');
+  if (form && status && /[?&]sent=1/.test(location.search)) {
+    form.hidden = true;
+    status.hidden = false;
+  }
 })();

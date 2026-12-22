@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | metoDATO by Datorian</title>
+  <meta name="description" content="Contact Datorian about metoDATO. Tell us which application costs the most to store and we will reply with an assessment.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#282d36">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="metoDATO home">
+        <img src="logo.png" alt="metoDATO" width="128" height="32">
+        <span class="brand-by">by Datorian</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Back to metoDATO</a>
+        <a href="../">Datorian home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="eyebrow">Start here</p>
+        <h1 id="contact-title" class="display-2">Tell us about <em>your application.</em></h1>
+        <p class="intro">Tell us which application costs the most to store. We will reply to your email address with an assessment of the savings and the steps to get there.</p>
+
+        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New metoDATO conversation request">
+          <input type="hidden" name="from_name" value="metoDATO website">
+          <input type="hidden" name="redirect" value="https://datorian.com/metodato/contact.html?sent=1">
+
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field full">
+            <label for="application">Which application costs the most to store?</label>
+            <input id="application" name="application" type="text">
+          </div>
+          <div class="field full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="btn primary">Send message</button>
+        </form>
+
+        <p id="form-status" class="form-status" role="status" hidden>Thank you. Your message has been sent, and we will reply to the email address you gave us.</p>
+
+        <address class="contact-address">
+          <p><strong>Datorian</strong></p>
+          <p>224 Brooklyn Avenue<br>Spotswood, New Jersey 08884</p>
+          <p>Phone <a href="tel:+17324700033">(732) 470-0033</a></p>
+          <p>Email <a href="mailto:info@datorian.com">info@datorian.com</a></p>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot">
+      <span>© Datorian. metoDATO is a Datorian product.</span>
+      <span><a href="../#privacy">Privacy policy</a></span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
