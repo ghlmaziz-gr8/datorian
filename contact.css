@@ -203,3 +203,8 @@ body.contact-page { padding-top: 0; }
 .success-steps li { display: flex; gap: 12px; align-items: flex-start; color: var(--muted, #5b6474); font-size: 15px; line-height: 1.5; }
 .success-steps .n { width: 26px; height: 26px; border-radius: 50%; background: var(--ink, #1b2130); color: #fff; display: grid; place-items: center; font-size: 12px; font-weight: 700; flex: 0 0 26px; }
 .success p strong { color: var(--ink, #1b2130); }
+
+/* Review step spans the full width of the form (fixes squeezed column) */
+.review, .consent, .step-nav, .btn-send, .progress { grid-column: 1 / -1; }
+.review { width: 100%; box-sizing: border-box; }
+.review-list dd { min-width: 0; overflow-wrap: anywhere; }
