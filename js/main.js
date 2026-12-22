@@ -164,18 +164,20 @@ jQuery(function($) {'use strict';
 		$.fn.animateNumbers = function(stop, commas, duration, ease) {
 			return this.each(function() {
 				var $this = $(this);
-				var start = parseInt($this.text().replace(/,/g, ""));
+				var prefix = $this.data("prefix") || "";
+				var suffix = $this.data("suffix") || "";
+				var start = parseInt($this.text().replace(/[^0-9.\-]/g, ""), 10) || 0;
 				commas = (commas === undefined) ? true : commas;
 				$({value: start}).animate({value: stop}, {
 					duration: duration == undefined ? 1000 : duration,
 					easing: ease == undefined ? "swing" : ease,
 					step: function() {
-						$this.text(Math.floor(this.value));
+						$this.text(prefix + Math.floor(this.value) + suffix);
 						if (commas) { $this.text($this.text().replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,")); }
 					},
 					complete: function() {
 						if (parseInt($this.text()) !== stop) {
-							$this.text(stop);
+							$this.text(prefix + stop + suffix);
 							if (commas) { $this.text($this.text().replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,")); }
 						}
 					}
