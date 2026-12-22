@@ -41,6 +41,13 @@
           <h1 id="contact-title">Tell us which application <em>costs the most to store.</em></h1>
           <p class="lede">We will reply to your email with an assessment of the savings and the steps to get there. We start with one application, so you see results before you commit to more.</p>
 
+          <div class="flow" aria-label="How metoDATO works">
+            <div class="flow-stage" style="--c:#0088cc"><span class="badge">1</span><div><strong>Govern</strong><span class="d">Know what data you hold and who can use it.</span></div></div>
+            <div class="flow-stage" style="--c:#c2410c"><span class="badge">2</span><div><strong>Optimize</strong><span class="d">Move cold data to low-cost cloud storage and keep it queryable.</span></div></div>
+            <div class="flow-stage" style="--c:#15803d"><span class="badge">3</span><div><strong>Prepare for AI</strong><span class="d">Build AI-ready datasets, metadata first. Values stay out unless you approve them.</span></div></div>
+          </div>
+          <p class="flow-note">Transfers move data between storage systems on demand, daily or weekly, and show the savings on every run.</p>
+
           <ul class="promise">
             <li><span class="ico" aria-hidden="true">1</span><div><strong>One application at a time</strong><span>Start with the system that costs the most, then expand.</span></div></li>
             <li><span class="ico" aria-hidden="true">2</span><div><strong>Savings measured against your baseline</strong><span>Every number is tied to your own cost, not a generic estimate.</span></div></li>
@@ -62,7 +69,6 @@
           <div id="form-alert" class="form-alert" role="alert"></div>
 
           <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-            <input type="hidden" name="access_key" value="a4fc6208-e97c-47ae-96cd-b1f8de9840bf">
             <input type="hidden" name="subject" value="New metoDATO conversation request">
             <input type="hidden" name="from_name" value="metoDATO website">
             <input type="hidden" id="interests" name="interests" value="Not specified">
@@ -132,7 +138,7 @@
               <div class="field">
                 <label for="message">Anything else we should know? <span class="opt">(optional)</span></label>
                 <textarea id="message" name="message" rows="5" maxlength="1200" placeholder="Current costs, retention rules, timelines, or concerns"></textarea>
-                <span class="counter" id="msg-count" aria-live="polite">0 / 1000</span>
+                <span class="counter" id="msg-count" aria-live="polite">0 / 1200</span>
                 <span class="err-msg" aria-live="polite"></span>
               </div>
             </fieldset>
@@ -155,7 +161,12 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="#0a7a3d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path class="tick-path" d="M5 12.5l4.5 4.5L19 7.5"/></svg>
             </div>
             <h2 tabindex="-1">Thank you<span id="success-name"></span>.</h2>
-            <p>Your request is in. We will reply to the email you gave us with an assessment and the steps to get there.</p>
+            <p>A confirmation is on its way to <strong id="success-email"></strong>. We will reply with an assessment and the next steps.</p>
+            <ol class="success-steps">
+              <li><span class="n">1</span><span>We review your request personally.</span></li>
+              <li><span class="n">2</span><span>We prepare an assessment of the savings for your application.</span></li>
+              <li><span class="n">3</span><span>We agree the next step together.</span></li>
+            </ol>
             <button type="button" class="btn-ghost" data-again>Send another request</button>
           </div>
         </div>
@@ -188,6 +199,7 @@
   </footer>
 
   <script src="app.js" defer></script>
+    <script>window.CONTACT_ENDPOINT = 'https://datorian-contact.ghlmaziz.workers.dev/';</script>
   <script src="contact.js" defer></script>
 </body>
 </html>

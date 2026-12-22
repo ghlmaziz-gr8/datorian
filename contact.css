@@ -159,3 +159,47 @@ a.direct-card:focus-visible { outline: 3px solid rgba(0, 136, 204, 0.4); outline
 /* The main site's stylesheet reserves 100px at the top of every page for its fixed menu. This page's menu is not fixed, so remove that space. */
 body.contact-page { padding-top: 0; }
 .contact-page .navbar { min-height: 0; }
+
+/* ---- Guided form, review step and confirmation ---- */
+.progress { margin: 0 0 30px; }
+.progress-track { height: 6px; background: var(--line, #dfe3ea); border-radius: 99px; overflow: hidden; }
+.progress-fill { height: 100%; width: 0; background: linear-gradient(90deg, #0088cc, #4ac3f0); border-radius: 99px; transition: width 0.45s ease; }
+.progress-steps { list-style: none; padding: 0; margin: 16px 0 0; display: flex; justify-content: space-between; gap: 8px; }
+.progress-steps li { display: flex; align-items: center; gap: 8px; color: var(--muted, #5b6474); font-size: 14px; font-weight: 600; }
+.progress-steps .dot { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 2px solid var(--line, #dfe3ea); font-size: 13px; transition: all 0.3s ease; flex: 0 0 30px; }
+.progress-steps li.current { color: var(--ink, #1b2130); }
+.progress-steps li.current .dot { border-color: #0088cc; background: #0088cc; color: #fff; box-shadow: 0 0 0 5px rgba(0, 136, 204, 0.15); }
+.progress-steps li.done .dot { border-color: #0a7a3d; background: #0a7a3d; color: #fff; }
+.progress-steps .txt { display: none; }
+@media (min-width: 600px) { .progress-steps .txt { display: inline; } }
+
+.step-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 6px 0 4px; }
+.step-nav button { padding: 14px 22px; border-radius: 999px; font: 700 15px "Open Sans", sans-serif; cursor: pointer; border: 1.5px solid var(--ink, #1b2130); background: transparent; color: var(--ink, #1b2130); transition: all 0.15s ease; }
+.step-nav .btn-back:hover { background: var(--ink, #1b2130); color: #fff; }
+.step-nav .btn-next { margin-left: auto; background: var(--ink, #1b2130); color: #fff; }
+.step-nav .btn-next:hover { background: #0088cc; border-color: #0088cc; }
+.step-nav button:focus-visible { outline: 3px solid rgba(0, 136, 204, 0.4); outline-offset: 3px; }
+
+.review { background: #fbfcfd; border: 1px solid var(--line, #dfe3ea); border-radius: 18px; padding: 24px; margin: 0 0 22px; animation: rise 0.4s ease both; }
+.review-title { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 1.4rem; margin: 0 0 4px; }
+.review-sub { color: var(--muted, #5b6474); font-size: 14px; margin: 0 0 18px; }
+.review-list { display: grid; grid-template-columns: 150px 1fr; gap: 12px 18px; margin: 0; }
+.review-list dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted, #5b6474); font-weight: 700; padding-top: 3px; }
+.review-list dd { margin: 0; font-size: 15px; color: var(--ink, #1b2130); word-break: break-word; }
+@media (max-width: 600px) { .review-list { grid-template-columns: 1fr; gap: 2px; } .review-list dt { margin-top: 10px; } }
+
+.chips.bump { animation: bump 0.25s ease; }
+@keyframes bump { 50% { transform: scale(1.02); } }
+
+.flow { display: grid; gap: 12px; margin: 0 0 14px; }
+.flow-stage { display: flex; gap: 14px; align-items: center; background: #fff; border: 1px solid var(--line, #dfe3ea); border-left: 5px solid var(--c, #0088cc); border-radius: 16px; padding: 16px 18px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.flow-stage:hover { transform: translateX(3px); box-shadow: 0 12px 26px rgba(27, 33, 48, 0.08); }
+.flow-stage .badge { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--c, #0088cc); color: #fff; font-weight: 700; flex: 0 0 42px; font-size: 16px; }
+.flow-stage strong { display: block; font-size: 15px; margin-bottom: 2px; }
+.flow-stage span.d { font-size: 14px; color: var(--muted, #5b6474); line-height: 1.5; }
+.flow-note { font-size: 13px; color: var(--muted, #5b6474); margin: 0 0 30px; line-height: 1.6; }
+
+.success-steps { list-style: none; padding: 0; margin: 20px auto 24px; max-width: 380px; text-align: left; display: grid; gap: 12px; }
+.success-steps li { display: flex; gap: 12px; align-items: flex-start; color: var(--muted, #5b6474); font-size: 15px; line-height: 1.5; }
+.success-steps .n { width: 26px; height: 26px; border-radius: 50%; background: var(--ink, #1b2130); color: #fff; display: grid; place-items: center; font-size: 12px; font-weight: 700; flex: 0 0 26px; }
+.success p strong { color: var(--ink, #1b2130); }
