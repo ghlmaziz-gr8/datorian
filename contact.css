@@ -155,3 +155,7 @@ a.direct-card:focus-visible { outline: 3px solid rgba(0, 136, 204, 0.4); outline
 .btn-send { height: 58px; margin-top: 8px; }
 .consent { margin-top: 0; margin-bottom: 22px; }
 @media (max-width: 600px) { .contact-card { padding: 24px; } .grid2 { grid-template-columns: 1fr; } }
+
+/* The main site's stylesheet reserves 100px at the top of every page for its fixed menu. This page's menu is not fixed, so remove that space. */
+body.contact-page { padding-top: 0; }
+.contact-page .navbar { min-height: 0; }
