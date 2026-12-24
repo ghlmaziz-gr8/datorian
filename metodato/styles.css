@@ -216,3 +216,18 @@ p { margin: 0 0 12px; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 760px) { .contact-form { grid-template-columns: 1fr; } }
+
+/* Marketing imagery */
+.hero { isolation: isolate; }
+.hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.28; z-index: -1; pointer-events: none; mask-image: linear-gradient(90deg, transparent 0%, #000 55%); -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%); }
+.stage-art { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.stage-art figure { margin: 0; border-radius: 16px; overflow: hidden; background: #f4f6fa; border: 1px solid rgba(40, 45, 54, 0.08); }
+.stage-art img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.stage-art figcaption { padding: 10px 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #334155; }
+.band { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; border-radius: 22px; margin: 0 0 40px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12); }
+.band-wide { aspect-ratio: 21 / 8; margin: 40px 0 28px; }
+@media (max-width: 760px) {
+  .stage-art { grid-template-columns: 1fr; }
+  .band, .band-wide { aspect-ratio: 16 / 9; border-radius: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .band, .stage-art img { transition: none; } }
